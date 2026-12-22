@@ -1,0 +1,32 @@
+
+Fritzing Recreation Instructions (Arduino Nano Tic-Tac-Toe with NeoPixel Strip) — Zig-Zag Mapping
+
+Parts:
+- Arduino Nano (Rev3)
+- WS2812B / NeoPixel strip (9 LEDs)
+- 9x arcade pushbuttons + 1x reset button
+- 330 Ω resistor (series with D6→DIN)
+- 1000 µF electrolytic capacitor (across +5V/GND near LEDs)
+- Breadboard + wires
+
+Breadboard View:
+1) Nano: tie +5V/GND to rails.
+2) NeoPixel strip (9 LEDs):
+   - DIN → D6 via 330 Ω
+   - +5V → 5V (or external 5V)
+   - GND → GND
+   - 1000 µF cap across 5V/GND (near strip)
+3) Buttons:
+   - One leg to GND
+   - Other leg to: D2, D3, D4, D5, D7, D8, D9, D10, D11
+4) Reset button:
+   - One leg to GND
+   - Other leg to A0
+
+Schematic View:
+- Keep the same nets. Buttons use INPUT_PULLUP (active LOW).
+- LED indexing in code is serpentine (zig-zag): 0 1 2 / 5 4 3 / 6 7 8.
+- If converting a single strip into a 3x3 panel, physically route data L→R on row1, drop down on right, R→L on row2, drop down on left, L→R on row3.
+
+Power:
+- Keep brightness low on USB (code sets 50). For full white, use an external 5V supply and common GND.

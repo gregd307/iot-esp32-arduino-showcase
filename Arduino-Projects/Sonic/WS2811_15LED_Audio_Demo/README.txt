@@ -1,0 +1,1 @@
+Edit LAST_TRACK in the sketch to match your highest file number in /01 (e.g., 3 for 001..003). D6->DIN, D11->DF RX (~1k), D10<-DF TX.

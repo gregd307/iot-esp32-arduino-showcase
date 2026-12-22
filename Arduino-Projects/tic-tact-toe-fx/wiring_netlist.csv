@@ -1,0 +1,23 @@
+Connection,Detail
+NeoPixel DIN,Nano D6 (330Ω in series)
+NeoPixel +5V,5V (or external 5V)
+NeoPixel GND,GND
+Cap 1000µF +,NeoPixel +5V
+Cap 1000µF -,NeoPixel GND
+Reset Button,A0 ↔ GND (active LOW)
+Button TL,D2 ↔ GND
+Button TM,D3 ↔ GND
+Button TR,D4 ↔ GND
+Button ML,D5 ↔ GND
+Button MM,D7 ↔ GND
+Button MR,D8 ↔ GND
+Button BL,D11 ↔ GND
+Button BM,D12 ↔ GND
+Button BR,A1 ↔ GND
+FX Trigger #0 (T00),Nano D9 → pull LOW to play
+FX Trigger #1 (T01),Nano D10 → pull LOW to play
+FX Trigger #2 (T02),Nano D13 → pull LOW to play
+FX Trigger #3 (T03),Nano A2 → pull LOW to play
+FX Trigger #4 (T04),Nano A3 → pull LOW to play
+FX Trigger #5 (T05),Nano A4 → pull LOW to play
+FX Trigger #6 (T06),Nano A5 → pull LOW to play

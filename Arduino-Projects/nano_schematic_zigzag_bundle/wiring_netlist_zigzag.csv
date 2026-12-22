@@ -1,0 +1,27 @@
+From,To / Note
+Nano D6,NeoPixel DIN (via 330Ω resistor)
+Nano 5V,NeoPixel +5V
+Nano GND,NeoPixel GND
+1000µF Capacitor +,NeoPixel +5V
+1000µF Capacitor -,NeoPixel GND
+Nano D2,Top-Left Button (other side to GND)
+Nano D3,Top-Mid Button (other side to GND)
+Nano D4,Top-Right Button (other side to GND)
+Nano D5,Mid-Left Button (other side to GND)
+Nano D7,Mid Button (other side to GND)
+Nano D8,Mid-Right Button (other side to GND)
+Nano D9,Bottom-Left Button (other side to GND)
+Nano D10,Bottom-Mid Button (other side to GND)
+Nano D11,Bottom-Right Button (other side to GND)
+Nano A0,Reset Button (other side to GND)
+,
+--- Zig-Zag Mapping (Square → LED Index) ---,
+Square 0,LED index 0 (serpentine)
+Square 1,LED index 1 (serpentine)
+Square 2,LED index 2 (serpentine)
+Square 3,LED index 5 (serpentine)
+Square 4,LED index 4 (serpentine)
+Square 5,LED index 3 (serpentine)
+Square 6,LED index 6 (serpentine)
+Square 7,LED index 7 (serpentine)
+Square 8,LED index 8 (serpentine)

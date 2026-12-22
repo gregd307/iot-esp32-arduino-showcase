@@ -1,0 +1,38 @@
+Tic-Tac-Toe (Arduino Nano) — Summary of Changes
+
+1) Adafruit_NeoPixel lighting with 3x3 grid:
+   - Zig-zag (serpentine) LED index map: 0 1 2 / 5 4 3 / 6 7 8
+   - DIN on D6 (through 330 Ω), +5V & GND with 1000 µF cap at LEDs
+   - Brightness limited to 50 for USB power safety
+
+2) Buttons & Reset:
+   - 3x3 buttons → D2,D3,D4,D5,D7,D8,D11,D12,A1 (INPUT_PULLUP, active LOW)
+   - Reset button on A0 (active LOW)
+
+3) Demo (attract) mode & idle timer:
+   - If idle 2 minutes, enter DEMO where random legal moves are made
+   - Reset at any time → fresh game, exits demo
+
+4) Audio moved to Adafruit Audio FX Sound Board:
+   - Nano only drives trigger pins (no audio generation on Nano)
+   - Place files on FX storage with these names:
+       T00.WAV = “Shall we play a game?”
+       T01.WAV = Player 1 blip
+       T02.WAV = Player 2 bloop
+       T03.WAV = Start fanfare
+       T04.WAV = Win (Player 1 / Red)
+       T05.WAV = Win (Player 2 / Green)
+       T06.WAV = Draw (Cat’s Game)
+   - Trigger wiring (Nano → FX Trigger):
+       D9→#0, D10→#1, D13→#2, A2→#3, A3→#4, A4→#5, A5→#6
+     (Keep Nano pins HIGH; pulse LOW ~80ms to play)
+   - Common ground required between Nano and FX board
+
+5) Win/Draw handling:
+   - Player 1 win: flash red LEDs + T04.WAV
+   - Player 2 win: flash green LEDs + T05.WAV
+   - Draw: flash white LEDs + T06.WAV
+
+Power notes:
+- 9 NeoPixels at white can exceed USB current; use external 5V for full brightness.
+- Always share GND between Nano, FX board, and LED power.
